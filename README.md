@@ -29,7 +29,7 @@
 | 認証                     | Firebase Authentication                                             |
 | 本番DB                   | TiDB Cloud Serverless (MySQL互換)                                   |
 | ローカル/テストDB        | MySQL 8 (docker compose)                                            |
-| 外部グルメAPI            | ホットペッパー グルメサーチAPI                                      |
+| 外部グルメAPI            | ホットペッパー グルメサーチAPI(今は使っていない)                                      |
 | AIチャット検索           | Google Gemini (2.5 Flash Lite) + Tavily Search API                  |
 | デプロイ                 | フロント: Vercel ／ バック: Google Cloud Run ／ DB: TiDB Serverless |
 
